@@ -10,8 +10,8 @@
 
 <p align="center">
   <b>Electronics Engineering Undergraduate & Researcher @ Instituto Militar de Engenharia (IME)</b><br/>
-  PIBIC/CNPq Researcher in Information Theory & Phylogenomics · RoboIME Autonomous Systems (USAR)<br/>
-  Core Focus: <b>Embedded Systems (C/C++ & Linux Kernel)</b>, <b>Robotics (ROS 2)</b>, and <b>Scientific Computing</b>
+  Former PIBIC/CNPq Fellow (Information Theory & Phylogenomics) · RoboIME Autonomous Systems (USAR)<br/>
+  Core Focus: <b>Embedded Systems (C/C++ & Embedded Linux)</b>, <b>Robotics (ROS 2)</b>, and <b>Applied AI & Scientific Computing</b>
 </p>
 
 </div>
@@ -21,10 +21,10 @@
 ### 🚀 About Me
 
 * 🎓 **Education:** Electronics Engineering undergraduate at **Instituto Militar de Engenharia (IME)** — Rio de Janeiro, Brazil.
-* 🔧 **Embedded & Systems:** Practical experience with heterogeneous SoCs (**STM32MP157D-DK1**), **Linux Industrial I/O (IIO)** kernel driver development in C++, ARM cross-compilation (Buildroot), and bare-metal STM32 firmware development.
-* 🔬 **Research (PIBIC/CNPq):** Designing high-throughput computational pipelines for mammalian phylogenomic inference using Kolmogorov Complexity, Normalized Compression Distance (NCD), and grammar-based compressors (IRR-C / ACFG). Presented at **X-Meeting 2026 (AB3C)**.
-* 🤖 **Autonomous Robotics (RoboIME):** Co-authored empirical research published in **Springer LNCS (ISMCR 2026)** on 3D LiDAR sensing, depth estimation, and SLAM benchmarking (ORB-SLAM3, Cartographer) for Urban Search and Rescue (USAR).
-* 🌐 **Languages:** English (Fluent / Professional), German (Conversational), Spanish (Technical Reading), Portuguese (Native).
+* 🔧 **Embedded & Systems:** Practical experience with heterogeneous SoCs (**STM32MP157D-DK1**), **Linux Industrial I/O (IIO)** user-space C++17 interfaces (`sysfs`), ARM cross-compilation (Buildroot), and ESP32/STM32 firmware.
+* 🔬 **Research (PIBIC/CNPq, 2025–2026):** Designed computational pipelines for mammalian phylogenomic inference using Kolmogorov Complexity, Normalized Compression Distance (NCD), and grammar-based compressors (IRR-C / ACFG). Primary author at **X-Meeting 2026 (AB3C)**.
+* 🤖 **Autonomous Robotics (RoboIME):** Co-authored empirical research presented at **ISMCR 2026** (accepted for publication in **Springer LNCS**) on 3D LiDAR sensing, depth estimation, and SLAM benchmarking (ORB-SLAM3, Cartographer) for Urban Search and Rescue (USAR).
+* 🌐 **Languages:** English (Fluent — TOEFL iBT C1), German (Conversational — DSD I B1), Spanish (Technical Reading), Portuguese (Native).
 
 ---
 
@@ -39,9 +39,9 @@
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
 [![MATLAB](https://img.shields.io/badge/MATLAB-ED8B00?style=flat-square&logo=mathworks&logoColor=white)](https://mathworks.com/)
 
-#### Embedded Systems, Kernel & Hardware
+#### Embedded Systems & Hardware
 [![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)](https://www.st.com/)
-[![Linux IIO](https://img.shields.io/badge/Linux_Kernel_IIO-FCC624?style=flat-square&logo=linux&logoColor=black)](https://kernel.org/)
+[![Linux IIO](https://img.shields.io/badge/Linux_IIO_(sysfs)-FCC624?style=flat-square&logo=linux&logoColor=black)](https://kernel.org/)
 [![FreeRTOS](https://img.shields.io/badge/FreeRTOS-008B8B?style=flat-square&logo=freertos&logoColor=white)](https://freertos.org/)
 [![ARM](https://img.shields.io/badge/ARM_Cortex--M%2FA7-0091BD?style=flat-square&logo=arm&logoColor=white)](https://arm.com/)
 [![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)](https://ros.org/)
@@ -86,33 +86,33 @@
       <h3>🛰️ <a href="https://github.com/VPariz/stm32-projeto-final-prog-aplicada">IoT Telemetry & Embedded Linux IIO</a></h3>
       <p><b>Electronics Engineering Capstone (IME 2026)</b></p>
       <ul>
-        <li>End-to-end user-space C++ application deployed on the dual-core <b>STM32MP157D-DK1</b> heterogeneous SoC.</li>
-        <li>Custom C++ device driver (<code>IrObstacleSensor</code>) interfacing natively with the <b>Linux Industrial I/O (IIO)</b> kernel subsystem for real-time proximity sensing.</li>
-        <li>Modular POSIX socket UDP architecture, ARM cross-compilation with Buildroot, and live visualization dashboard.</li>
+        <li>End-to-end user-space C++17 application deployed on the dual-core <b>STM32MP157D-DK1</b> heterogeneous SoC.</li>
+        <li>Object-oriented C++17 wrapper (<code>IrObstacleSensor</code>) interfacing with the <b>Linux Industrial I/O (IIO)</b> <code>sysfs</code> subsystem for real-time proximity sensing.</li>
+        <li>Modular UDP socket telemetry architecture, ARM cross-compilation with Buildroot, and live visualization dashboard.</li>
       </ul>
-      <p><b>Technologies:</b> <code>C++</code> • <code>Linux Kernel IIO</code> • <code>STM32MP1</code> • <code>Buildroot</code> • <code>UDP Sockets</code></p>
+      <p><b>Technologies:</b> <code>C++17</code> • <code>Linux IIO (sysfs)</code> • <code>STM32MP1</code> • <code>Buildroot</code> • <code>UDP Sockets</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/VPariz/benchmark-slam-usar">USAR Autonomous Robotics & SLAM Benchmark</a></h3>
-      <p><b>Published in ISMCR 2026 (Springer LNCS)</b></p>
+      <p><b>Presented at ISMCR 2026 (Accepted — Springer LNCS)</b></p>
       <ul>
-        <li>Validation of an autonomous ground vehicle (TurtleBot3) for Urban Search and Rescue (USAR) operations.</li>
-        <li>Sensor integration and benchmarking (Ouster 3D LiDAR, Intel RealSense D435) under ROS 2 and Debian Linux.</li>
-        <li>Experimental performance analysis comparing Cartographer, ORB-SLAM3, and monocular depth neural estimation.</li>
+        <li>Experimental benchmark dataset and dynamic Python CLI analyzer for USAR ground robots (TurtleBot3 & Clearpath Jackal).</li>
+        <li>Sensor integration and benchmarking (Ouster 3D LiDAR, LDS-02, Intel RealSense D435) under ROS 2 and Debian Linux.</li>
+        <li>Empirical comparison of Cartographer, ORB-SLAM3, MiDaS, and MapAnything across latency, footprint, and dimensional accuracy.</li>
       </ul>
-      <p><b>Technologies:</b> <code>ROS 2</code> • <code>C++</code> • <code>Python</code> • <code>SLAM</code> • <code>LiDAR</code> • <code>OpenCV</code></p>
+      <p><b>Technologies:</b> <code>ROS 2</code> • <code>Python</code> • <code>SLAM</code> • <code>LiDAR</code> • <code>Intel RealSense</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/VPariz/modelos-tr3">Stochastic Video Signal Analysis</a></h3>
-      <p><b>Probabilistic Systems & Signal Processing (IME)</b></p>
+      <h3>⚡ <a href="https://github.com/VPariz/bot-promocoes-telegram">Multi-LLM Async Deal Pipeline (Telegram)</a></h3>
+      <p><b>Applied AI & Automation Pipeline</b></p>
       <ul>
-        <li>Spectral and stochastic modeling of video sequences encoded under H.263 and MPEG-4 standards.</li>
-        <li>Computation of statistical moments (mean, variance, RMS, VMQ), covariance matrices, and signal decorrelation.</li>
-        <li>Extraction of Autocorrelation Functions (ACF) and Power Spectral Density (PSD) with noise chromaticity analysis.</li>
+        <li>Asynchronous Telegram channel monitor built on MTProto (Telethon) with real-time event streaming.</li>
+        <li>Hierarchical multi-LLM classification and structured extraction using <b>Groq (Llama 3)</b>, <b>DeepSeek</b>, and <b>Gemini</b> APIs with automatic fallback.</li>
+        <li>Automated deduplication, filtering, and persistence to Google Sheets.</li>
       </ul>
-      <p><b>Technologies:</b> <code>Python</code> • <code>Signal Processing</code> • <code>NumPy</code> • <code>SciPy</code> • <code>Matplotlib</code></p>
+      <p><b>Technologies:</b> <code>Python</code> • <code>Asyncio</code> • <code>Telethon</code> • <code>LLMs (Groq/DeepSeek/Gemini)</code> • <code>Google Sheets API</code></p>
     </td>
   </tr>
 </table>
@@ -121,10 +121,9 @@
 <summary><b>🔍 Other Systems, Firmware & Open-Source Repositories</b></summary>
 <br/>
 
-* 🎮 [**jogo-da-velha-sockets-tcp**](https://github.com/VPariz/jogo-da-velha-sockets-tcp) — Cross-platform network Tic-Tac-Toe in C over raw TCP sockets (POSIX & Winsock2) with custom application-layer message protocol, turn synchronization, and official LaTeX technical report (IME).
-* ⚡ [**Teste-Ponte-H**](https://github.com/VPariz/Teste-Ponte-H) — Bare-metal C firmware for dual DC motor actuation through H-bridge power stages on STM32 BluePill (STM32F103 / HAL) for RoboIME robotics.
-* 🌐 [**esp32-home-automation-iot**](https://github.com/VPariz/esp32-home-automation-iot) — ESP32 smart home automation firmware (embedded HTTP webserver with STA/SoftAP failover, Bluetooth SPP remote control, and optocoupled AC relay actuation) with comprehensive 9-page LaTeX engineering guide.
-* 🤖 [**bot-promocoes-telegram**](https://github.com/VPariz/bot-promocoes-telegram) — Asynchronous Telegram scraper using MTProto with hierarchical multi-LLM deal extraction (Groq, DeepSeek, Gemini) and Google Sheets integration.
+* 📊 [**modelos-tr3**](https://github.com/VPariz/modelos-tr3) — Stochastic and spectral modeling of H.263 and MPEG-4 encoded video signals (ACF, PSD, covariance decorrelation) in Python with LaTeX technical report (IME).
+* 🎮 [**jogo-da-velha-sockets-tcp**](https://github.com/VPariz/jogo-da-velha-sockets-tcp) — Client-server network Tic-Tac-Toe in C over TCP sockets (Winsock2 / Windows) with custom application-layer message protocol, turn synchronization, and LaTeX technical report (IME).
+* 🌐 [**esp32-home-automation-iot**](https://github.com/VPariz/esp32-home-automation-iot) — ESP32 smart home automation firmware (embedded HTTP webserver with STA/SoftAP failover, Bluetooth SPP remote control, and optocoupled AC relay actuation) with 9-page LaTeX engineering guide.
 * 📋 [**painel-vagas-flask**](https://github.com/VPariz/painel-vagas-flask) — Full-stack recruitment CRM tracking technical interview pipelines with RFC 5545 iCalendar feeds and Google Calendar OAuth 2.0.
 
 </details>
@@ -135,11 +134,11 @@
 
 * 🏆 **ISMCR 2026 (27th International Symposium on Measurement and Control in Robotics)**  
   *Comparative Evaluation of Low-Cost Sensing and Mapping Solutions for Teleoperated Ground Robots in USAR*  
-  *Published in Springer Lecture Notes in Computer Science (LNCS)* | Co-author.
+  *Presented & Accepted for Publication in Springer Lecture Notes in Computer Science (LNCS)* | Co-author.
 
 * 🧬 **X-Meeting 2026 (Brazilian Association of Bioinformatics & Computational Biology - AB3C)**  
   *Grammar-Based Compression for Evolutionary Distance Estimation: Mammalian Phylogenetics via NCD*  
-  *Conference Proceedings & Poster* | Primary Author.
+  *Presented & Accepted (Conference Proceedings & Poster)* | Primary Author.
 
 ---
 
